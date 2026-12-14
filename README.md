@@ -1,6 +1,6 @@
 ### Olá, eu sou o Caio
 
-Desenvolvedor full stack em Goiânia. Faço sites, sistemas sob medida e aplicativos para iPhone e Android, e acompanho cada projeto até depois de ele ir ao ar: hospedagem, domínio, backup e monitoramento.
+Desenvolvedor full stack júnior em Goiânia. Faço sites, sistemas sob medida e aplicativos para iPhone e Android, e acompanho cada projeto até depois de ele ir ao ar: hospedagem, domínio, backup e monitoramento.
 
 #### Projetos no ar
 
