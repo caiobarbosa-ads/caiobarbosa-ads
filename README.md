@@ -7,7 +7,7 @@ Desenvolvedor full stack em Goiânia. Faço sites, sistemas sob medida e aplicat
 | Projeto | O que é |
 |---|---|
 | [Núcleo Matriz Office](https://nucleomatriz.com.br) | Plataforma de relacionamento com arquitetos e designers parceiros: cadastro, pontos, vendas, benefícios e resgates, com painel administrativo e automações de e-mail. |
-| [Guia da Chapada dos Veadeiros](https://chapada.caiob.com.br) | Guia de cachoeiras, pousadas, restaurantes e eventos da região. Site, painel de gestão, API e app para iPhone e Android. |
+| [Guia da Chapada dos Veadeiros](https://chapada.caiob.com.br) | Guia de cachoeiras, pousadas, restaurantes e eventos da região. Site, painel de gestão, API e app. [Baixe na App Store](https://apps.apple.com/br/app/id6835622789). |
 | [IQR](https://www.iqr.com.br) | Site institucional com painel privado: drive corporativo, blog, currículos, canal de denúncias e gestão de usuários. |
 | [AM Car Suspensão](https://www.amcarsuspensao.com.br) | Site da oficina, com página de contato rápido. |
 | [Max Conversões](https://www.maxconversoes.com.br) | Site institucional de uma agência de Google Meu Negócio. |
