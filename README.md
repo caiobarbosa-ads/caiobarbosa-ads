@@ -1,10 +1,10 @@
 # Caio Barbosa
-### DevOps Júnior · Cloud · Infraestrutura · Automação
+### DevOps & Cloud Engineer Júnior · SRE · Infraestrutura
 Goiânia, GO · [caiob.com.br](https://caiob.com.br)
 
 #### Sobre mim
 
-Sou DevOps júnior e meu foco é **infraestrutura e computação em nuvem**. Cuido de todo o caminho de um sistema até a produção: provisionamento de servidores, redes e firewall, containers, publicação automatizada, domínios e certificados, backup, monitoramento e controle de custos na nuvem.
+Sou DevOps & Cloud Engineer júnior e meu foco é **infraestrutura e computação em nuvem**. Cuido de todo o caminho de um sistema até a produção: provisionamento de servidores, redes e firewall, containers, publicação automatizada, domínios e certificados, backup, monitoramento e controle de custos na nuvem.
 
 Hoje opero a infraestrutura de sistemas reais de clientes, em produção, na **Oracle Cloud (OCI)**, e sigo me especializando em **AWS**, orquestração com **Kubernetes** e infraestrutura como código com **Terraform**.
 
@@ -40,18 +40,20 @@ No dia a dia uso **agentes de IA** (Claude Code, Codex e Antigravity) para desen
 |---|---|
 | Cloud | Oracle Cloud (Compute, VCN, Security Lists, Block Volume, IP reservado, Budgets, OCI CLI) · AWS (EC2, S3, IAM, VPC) |
 | Edge e hospedagem | Cloudflare (DNS, proxy, SSL) · Vercel |
-| Sistema operacional | Linux Ubuntu · systemd · cron · journald · apt |
+| Linux | Ubuntu · systemd · cron · journald · apt · permissões · processos · gerenciamento de disco |
+| Redes | TCP/IP · DNS · HTTP/HTTPS · TLS · portas · sub-redes · rotas · firewall · proxy reverso (Caddy) |
 | Scripts | Bash · Python |
+| Versionamento | Git · GitHub |
 | Containers | Docker · Docker Compose |
-| Orquestração | Kubernetes (k3s) |
+| Orquestração | Kubernetes (k3s): pods, deployments, services, ingress · Helm |
 | Infraestrutura como código | Terraform |
 | Gerência de configuração | Ansible |
-| CI/CD | GitHub Actions · Git · GitHub |
-| Redes | DNS · TLS/HTTPS · proxy reverso (Caddy) · sub-redes · rotas · firewall |
-| Segurança | Hardening de SSH · fail2ban · iptables · MFA · autenticação por chave · segredos fora do repositório |
-| Dados | PostgreSQL · Redis (operação, backup e restauração) |
+| CI/CD | GitHub Actions |
+| Segurança | Autenticação por chave SSH · fail2ban · iptables · MFA · IAM com menor privilégio · segredos fora do repositório |
+| Dados | PostgreSQL · Redis · SQL · backup e restauração |
 | Backup e continuidade | Backup diário automatizado · verificação sha256 · testes de restauração |
-| Observabilidade | Monitoramento de disponibilidade · alertas · análise de logs · Prometheus · Grafana |
+| Observabilidade | Monitoramento de disponibilidade · logs · alertas · Prometheus · Grafana |
+| Confiabilidade (SRE) | SLI e SLO · resposta a incidentes · pós-mortem |
 | FinOps | Orçamentos e alertas de custo · análise de faturamento na nuvem |
 | Desenvolvimento | TypeScript · Node.js · Next.js · React · React Native (Expo) · Prisma |
 | IA e automação | Claude Code · Codex · Antigravity · MCP (memória compartilhada entre agentes) |
