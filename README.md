@@ -36,29 +36,25 @@ No dia a dia uso **agentes de IA** (Claude Code, Codex e Antigravity) para desen
 
 #### Competências
 
-| Área | Ferramentas e conceitos | Nível |
-|---|---|---|
-| Cloud | Oracle Cloud (Compute, VCN, Security Lists, Block Volume, IP reservado, Budgets, OCI CLI) | Produção |
-| Cloud | AWS (EC2, S3, IAM, VPC) | Estudando |
-| Edge e hospedagem | Cloudflare (DNS, proxy, SSL) · Vercel | Produção |
-| Sistema operacional | Linux Ubuntu · systemd · cron · journald · apt | Produção |
-| Scripts | Bash · Python | Produção |
-| Containers | Docker · Docker Compose | Produção |
-| Orquestração | Kubernetes (k3s) | Laboratório |
-| Infraestrutura como código | Terraform | Laboratório |
-| Gerência de configuração | Ansible | Estudando |
-| CI/CD | GitHub Actions · Git · GitHub | Produção |
-| Redes | DNS · TLS/HTTPS · proxy reverso (Caddy) · sub-redes · rotas · firewall | Produção |
-| Segurança | Hardening de SSH · fail2ban · iptables · MFA · autenticação por chave · segredos fora do repositório | Produção |
-| Dados | PostgreSQL · Redis (operação, backup e restauração) | Produção |
-| Backup e continuidade | Backup diário automatizado · verificação sha256 · testes de restauração | Produção |
-| Observabilidade | Monitoramento de disponibilidade · alertas · análise de logs | Produção |
-| Observabilidade | Prometheus · Grafana | Laboratório |
-| FinOps | Orçamentos e alertas de custo · análise de faturamento na nuvem | Produção |
-| Desenvolvimento | TypeScript · Node.js · Next.js · React · React Native (Expo) · Prisma | Projetos |
-| IA e automação | Claude Code · Codex · Antigravity · MCP (memória compartilhada entre agentes) | Dia a dia |
-
-> **Produção:** em uso em sistemas de clientes. **Laboratório:** praticado no meu ambiente de estudos na nuvem. **Estudando:** em formação.
+| Área | Ferramentas e conceitos |
+|---|---|
+| Cloud | Oracle Cloud (Compute, VCN, Security Lists, Block Volume, IP reservado, Budgets, OCI CLI) · AWS (EC2, S3, IAM, VPC) |
+| Edge e hospedagem | Cloudflare (DNS, proxy, SSL) · Vercel |
+| Sistema operacional | Linux Ubuntu · systemd · cron · journald · apt |
+| Scripts | Bash · Python |
+| Containers | Docker · Docker Compose |
+| Orquestração | Kubernetes (k3s) |
+| Infraestrutura como código | Terraform |
+| Gerência de configuração | Ansible |
+| CI/CD | GitHub Actions · Git · GitHub |
+| Redes | DNS · TLS/HTTPS · proxy reverso (Caddy) · sub-redes · rotas · firewall |
+| Segurança | Hardening de SSH · fail2ban · iptables · MFA · autenticação por chave · segredos fora do repositório |
+| Dados | PostgreSQL · Redis (operação, backup e restauração) |
+| Backup e continuidade | Backup diário automatizado · verificação sha256 · testes de restauração |
+| Observabilidade | Monitoramento de disponibilidade · alertas · análise de logs · Prometheus · Grafana |
+| FinOps | Orçamentos e alertas de custo · análise de faturamento na nuvem |
+| Desenvolvimento | TypeScript · Node.js · Next.js · React · React Native (Expo) · Prisma |
+| IA e automação | Claude Code · Codex · Antigravity · MCP (memória compartilhada entre agentes) |
 
 #### Sistemas e apps em produção
 
