@@ -1,11 +1,11 @@
-# Caio Barbosa
-### DevOps & Cloud Engineer Júnior
+# Caio F. Barbosa
+### DevOps & Cloud Engineer
 Infraestrutura · SRE · Platform Engineering<br>
-Goiânia, GO · [caiob.com.br](https://caiob.com.br)
+Goiânia, GO · [caiob.com.br](https://caiob.com.br) · [LinkedIn](https://www.linkedin.com/in/caiofonsecabarbosa)
 
 #### Sobre mim
 
-Sou DevOps & Cloud Engineer júnior e meu foco é **infraestrutura e computação em nuvem**. Cuido de todo o caminho de um sistema até a produção: provisionamento de servidores, redes e firewall, containers, publicação automatizada, domínios e certificados, backup, monitoramento e controle de custos na nuvem.
+Sou DevOps & Cloud Engineer e meu foco é **infraestrutura e computação em nuvem**. Cuido de todo o caminho de um sistema até a produção: provisionamento de servidores, redes e firewall, containers, publicação automatizada, domínios e certificados, backup, monitoramento e controle de custos na nuvem.
 
 Hoje opero a infraestrutura de sistemas reais de clientes, em produção, na **Oracle Cloud (OCI)**, e sigo me especializando em **AWS**, orquestração com **Kubernetes** e infraestrutura como código com **Terraform**.
 
@@ -49,11 +49,11 @@ No dia a dia uso **agentes de IA** (Claude Code, Codex e Antigravity) para desen
 
 | Área | Ferramentas e conceitos |
 |---|---|
-| Cloud | Oracle Cloud (Compute, VCN, Security Lists, Block Volume, IP reservado, Budgets, OCI CLI) · AWS (EC2, S3, IAM, VPC) |
+| Cloud | Oracle Cloud (Compute, VCN, Security Lists, Block Volume, IP reservado, Budgets, OCI CLI) · AWS (EC2, S3, IAM, VPC) · Google Cloud (GCP) |
 | Edge e hospedagem | Cloudflare (DNS, proxy, SSL) · Vercel |
 | Linux | Ubuntu · systemd · cron · journald · apt · permissões · processos · gerenciamento de disco |
 | Redes | TCP/IP · DNS · HTTP/HTTPS · TLS · portas · sub-redes · rotas · firewall · proxy reverso (Caddy) |
-| Scripts | Bash · Python |
+| Scripts e linguagens | Bash · Python · Rust |
 | Versionamento | Git · GitHub |
 | Containers | Docker · Docker Compose |
 | Orquestração | Kubernetes (k3s): pods, deployments, services, ingress · Helm |
@@ -74,7 +74,7 @@ No dia a dia uso **agentes de IA** (Claude Code, Codex e Antigravity) para desen
 | Projeto | O que é |
 |---|---|
 | [Núcleo Matriz Office](https://nucleomatriz.com.br) | Plataforma de relacionamento com arquitetos e designers parceiros: cadastro, pontos, vendas, benefícios e resgates, com painel administrativo e automações de e-mail. |
-| [Guia da Chapada dos Veadeiros](https://chapada.caiob.com.br) | Guia de cachoeiras, pousadas, restaurantes e eventos da região: site, painel de gestão, API e app para iPhone. [Baixe na App Store](https://apps.apple.com/br/app/id6835622789). |
+| [Chapada dos Veadeiros Criativa](https://chapada.caiob.com.br) | Guia de cachoeiras, pousadas, restaurantes e eventos da região: site, painel de gestão, API e app para iPhone. [Baixe na App Store](https://apps.apple.com/br/app/id6835622789). |
 | [IQR](https://www.iqr.com.br) | Site institucional com sistema privado: drive corporativo, blog, currículos, canal de denúncias e gestão de usuários. |
 
 Também opero sistemas internos de clientes, que não são públicos: atendimento por WhatsApp com CRM, agenda e disparos; plataforma de aulas on-line com vídeo ao vivo; emissor de propostas comerciais com geração de PDF; e bases de conhecimento com IA para atendimento.
@@ -92,4 +92,4 @@ Mantenho um servidor próprio na Oracle Cloud dedicado a estudo, onde pratico Ku
 
 #### Contato
 
-[caiob.com.br](https://caiob.com.br)
+[caiob.com.br](https://caiob.com.br) · [LinkedIn](https://www.linkedin.com/in/caiofonsecabarbosa)
