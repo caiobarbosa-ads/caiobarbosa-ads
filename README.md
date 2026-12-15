@@ -37,6 +37,14 @@ No dia a dia uso **agentes de IA** (Claude Code, Codex e Antigravity) para desen
 - **Monitoramento** de disponibilidade, com alerta quando algum sistema sai do ar
 - **Manutenção contínua**: atualizações de sistema, padronização entre servidores, rotação de logs, proteção contra força bruta e orçamento com alertas de custo
 
+#### Projetos open source
+
+| Projeto | O que é |
+|---|---|
+| [vps-tui](https://github.com/caiobarbosa-ads/vps-tui) | Painel no terminal para servidores Linux: containers Docker e logs ao vivo por SSH, sem instalar nada nos servidores. |
+| [cofre-backups-publico](https://github.com/caiobarbosa-ads/cofre-backups-publico) | Cofre de backups auto-hospedado: recebe os backups dos sistemas, guarda os últimos N de cada um e confere a integridade por sha256, com upload em partes que retoma de onde parou. |
+| [hipocampo](https://github.com/caiobarbosa-ads/hipocampo) | Memória de longo prazo compartilhada entre agentes de IA (Claude Code, Codex, Antigravity): servidor MCP, busca híbrida e painel web. |
+
 #### Competências
 
 | Área | Ferramentas e conceitos |
