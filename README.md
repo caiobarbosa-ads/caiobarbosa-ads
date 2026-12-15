@@ -9,9 +9,7 @@ Sou DevOps & Cloud Engineer e meu foco é **infraestrutura e computação em nuv
 
 Hoje opero a infraestrutura de sistemas reais de clientes, em produção, na **Oracle Cloud (OCI)**, e sigo me especializando em **AWS**, orquestração com **Kubernetes** e infraestrutura como código com **Terraform**.
 
-Também trabalho com **desenvolvimento web e mobile**, o que me ajuda a entender as aplicações que opero, do código ao servidor, e a conversar bem com quem desenvolve.
-
-No dia a dia uso **agentes de IA** (Claude Code, Codex e Antigravity) para desenvolver, automatizar tarefas de infraestrutura e investigar incidentes. Também mantenho um servidor de memória compartilhada entre esses agentes (MCP), hospedado na minha própria infraestrutura, para que eles continuem o trabalho entre sessões com o mesmo contexto.
+Também crio ferramentas próprias para a operação, como as que estão abaixo.
 
 #### Áreas de atuação
 
@@ -24,7 +22,6 @@ No dia a dia uso **agentes de IA** (Claude Code, Codex e Antigravity) para desen
 - **Confiabilidade (SRE):** resposta a incidentes, pós-mortem e metas de disponibilidade (SLI e SLO)
 - **Platform Engineering:** padronização de servidores e pipelines reutilizáveis para publicar sistemas do mesmo jeito
 - **FinOps:** acompanhamento de custos e alertas de orçamento na nuvem
-- **Automação com IA:** agentes de IA aplicados a desenvolvimento e operação
 
 #### Em produção hoje
 
@@ -66,8 +63,7 @@ No dia a dia uso **agentes de IA** (Claude Code, Codex e Antigravity) para desen
 | Observabilidade | Monitoramento de disponibilidade · logs · alertas · Prometheus · Grafana |
 | Confiabilidade (SRE) | SLI e SLO · resposta a incidentes · pós-mortem |
 | FinOps | Orçamentos e alertas de custo · análise de faturamento na nuvem |
-| Desenvolvimento | TypeScript · Node.js · Next.js · React · React Native (Expo) · Prisma |
-| IA e automação | Claude Code · Codex · Antigravity · MCP (memória compartilhada entre agentes) |
+| Aplicações | Node.js · Next.js · React |
 
 #### Sistemas e apps em produção
 
