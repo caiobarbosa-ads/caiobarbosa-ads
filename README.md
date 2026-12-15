@@ -1,5 +1,6 @@
 # Caio Barbosa
-### DevOps & Cloud Engineer Júnior · SRE · Infraestrutura
+### DevOps & Cloud Engineer Júnior
+Infraestrutura · SRE · Platform Engineering<br>
 Goiânia, GO · [caiob.com.br](https://caiob.com.br)
 
 #### Sobre mim
@@ -20,6 +21,8 @@ No dia a dia uso **agentes de IA** (Claude Code, Codex e Antigravity) para desen
 - **Redes e segurança:** VCN, sub-redes, firewall, DNS, TLS, proxy reverso e hardening de servidores
 - **Backup e continuidade:** backups automáticos, verificação de integridade e testes de restauração
 - **Observabilidade:** monitoramento de disponibilidade, logs e alertas
+- **Confiabilidade (SRE):** resposta a incidentes, pós-mortem e metas de disponibilidade (SLI e SLO)
+- **Platform Engineering:** padronização de servidores e pipelines reutilizáveis para publicar sistemas do mesmo jeito
 - **FinOps:** acompanhamento de custos e alertas de orçamento na nuvem
 - **Automação com IA:** agentes de IA aplicados a desenvolvimento e operação
 
