@@ -9,7 +9,7 @@ Sou DevOps & Cloud Engineer e meu foco é **infraestrutura e computação em nuv
 
 Hoje opero a infraestrutura de sistemas reais de clientes, em produção, na **Oracle Cloud (OCI)**, e sigo me especializando em **AWS**, orquestração com **Kubernetes** e infraestrutura como código com **Terraform**.
 
-Também crio ferramentas próprias para a operação, como as que estão abaixo.
+Também crio sistemas sob medida para clientes e ferramentas próprias para a operação, como as que estão abaixo.
 
 #### Áreas de atuação
 
@@ -50,7 +50,7 @@ Também crio ferramentas próprias para a operação, como as que estão abaixo.
 | Edge e hospedagem | Cloudflare (DNS, proxy, SSL) · Vercel |
 | Linux | Ubuntu · systemd · cron · journald · apt · permissões · processos · gerenciamento de disco |
 | Redes | TCP/IP · DNS · HTTP/HTTPS · TLS · portas · sub-redes · rotas · firewall · proxy reverso (Caddy) |
-| Scripts e linguagens | Bash · Python · Rust |
+| Scripts | Bash · Python |
 | Versionamento | Git · GitHub |
 | Containers | Docker · Docker Compose |
 | Orquestração | Kubernetes (k3s): pods, deployments, services, ingress · Helm |
@@ -63,7 +63,6 @@ Também crio ferramentas próprias para a operação, como as que estão abaixo.
 | Observabilidade | Monitoramento de disponibilidade · logs · alertas · Prometheus · Grafana |
 | Confiabilidade (SRE) | SLI e SLO · resposta a incidentes · pós-mortem |
 | FinOps | Orçamentos e alertas de custo · análise de faturamento na nuvem |
-| Aplicações | Node.js · Next.js · React |
 
 #### Sistemas e apps em produção
 
