@@ -29,7 +29,7 @@ Também crio sistemas sob medida para clientes e ferramentas próprias para a op
 - **Aplicações em containers** com Docker Compose, mais bancos PostgreSQL, Redis, filas e um servidor de vídeo em tempo real
 - **Proxy reverso com Caddy**, com HTTPS automático e roteamento por domínio
 - **DNS e proxy na Cloudflare** para os domínios dos clientes
-- **Backup diário automático** de todos os sistemas num cofre próprio, com verificação de integridade por sha256 ([código aberto](https://github.com/caiobarbosa-ads/cofre-backups-publico))
+- **Backup diário automático** de todos os sistemas num servidor de backup próprio, com verificação de integridade por sha256 ([código aberto](https://github.com/caiobarbosa-ads/silo-backups))
 - **CI/CD com GitHub Actions**: testes, checagem de migrations antes do deploy e build de app iOS publicado na App Store
 - **Monitoramento** de disponibilidade, com alerta quando algum sistema sai do ar
 - **Manutenção contínua**: atualizações de sistema, padronização entre servidores, rotação de logs, proteção contra força bruta e orçamento com alertas de custo
@@ -39,7 +39,7 @@ Também crio sistemas sob medida para clientes e ferramentas próprias para a op
 | Projeto | O que é |
 |---|---|
 | [vps-tui](https://github.com/caiobarbosa-ads/vps-tui) | Painel no terminal para servidores Linux: containers Docker e logs ao vivo por SSH, sem instalar nada nos servidores. |
-| [cofre-backups-publico](https://github.com/caiobarbosa-ads/cofre-backups-publico) | Cofre de backups auto-hospedado: recebe os backups dos sistemas, guarda os últimos N de cada um e confere a integridade por sha256, com upload em partes que retoma de onde parou. |
+| [silo-backups](https://github.com/caiobarbosa-ads/silo-backups) | Painel de backups auto-hospedado: recebe os backups dos sistemas, guarda os últimos N de cada um e confere a integridade por sha256, com upload em partes que retoma de onde parou. |
 | [hipocampo](https://github.com/caiobarbosa-ads/hipocampo) | Memória de longo prazo compartilhada entre agentes de IA (Claude Code, Codex, Antigravity): servidor MCP, busca híbrida e painel web. |
 
 #### Competências
