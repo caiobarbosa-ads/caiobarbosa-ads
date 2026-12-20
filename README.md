@@ -41,6 +41,7 @@ Também crio sistemas sob medida para clientes e ferramentas próprias para a op
 | [vps-tui](https://github.com/caiobarbosa-ads/vps-tui) | Painel no terminal para servidores Linux: containers Docker e logs ao vivo por SSH, sem instalar nada nos servidores. |
 | [silo-backups](https://github.com/caiobarbosa-ads/silo-backups) | Painel de backups auto-hospedado: recebe os backups dos sistemas, guarda os últimos N de cada um e confere a integridade por sha256, com upload em partes que retoma de onde parou. |
 | [hipocampo](https://github.com/caiobarbosa-ads/hipocampo) | Memória de longo prazo compartilhada entre agentes de IA (Claude Code, Codex, Antigravity): servidor MCP, busca híbrida e painel web. |
+| [git-setup](https://github.com/caiobarbosa-ads/git-setup) | Configuração base de Git com hook de pre-commit que barra segredos, chaves e e-mail fora do noreply, e script que confere o histórico de um repositório. |
 
 #### Competências
 
