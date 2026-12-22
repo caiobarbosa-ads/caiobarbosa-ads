@@ -1,49 +1,46 @@
-# Caio F. Barbosa
-### DevOps & Cloud Engineer
-Infraestrutura · SRE · Platform Engineering<br>
-Goiânia, GO · [caiob.com.br](https://caiob.com.br) · [LinkedIn](https://www.linkedin.com/in/caiofonsecabarbosa)
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/banner-tall-dark.svg"><source media="(max-width: 640px)" srcset="assets/banner-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-wide-dark.svg"><img src="assets/banner-wide-light.svg" alt="Caio F. Barbosa, DevOps & Cloud Engineer. Infraestrutura, SRE e Platform Engineering." width="100%"></picture>
 
-#### Sobre mim
+Cuido de todo o caminho de um sistema até a produção: servidor, rede, containers, publicação automática, domínio, backup e monitoramento. Hoje opero a infraestrutura de sistemas reais de clientes na **Oracle Cloud** e sigo me especializando em **AWS**, **Kubernetes** e **Terraform**.
 
-Sou DevOps & Cloud Engineer e meu foco é **infraestrutura e computação em nuvem**. Cuido de todo o caminho de um sistema até a produção: provisionamento de servidores, redes e firewall, containers, publicação automatizada, domínios e certificados, backup, monitoramento e controle de custos na nuvem.
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/icones-tall-dark-parado.webp"><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="assets/icones-tall-light-parado.webp"><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/icones-wide-dark-parado.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/icones-wide-light-parado.webp"><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/icones-tall-dark.webp"><source media="(max-width: 640px)" srcset="assets/icones-tall-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/icones-wide-dark.webp"><img src="assets/icones-wide-light.webp" alt="AWS, Docker, Terraform, Kubernetes, GitHub Actions, Oracle Cloud e Linux" width="100%"></picture>
 
-Hoje opero a infraestrutura de sistemas reais de clientes, em produção, na **Oracle Cloud (OCI)**, e sigo me especializando em **AWS**, orquestração com **Kubernetes** e infraestrutura como código com **Terraform**.
+### Como eu coloco um sistema no ar
 
-Também crio sistemas sob medida para clientes e ferramentas próprias para a operação, como as que estão abaixo.
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/infra-tall-dark.svg"><source media="(max-width: 640px)" srcset="assets/infra-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/infra-wide-dark.svg"><img src="assets/infra-wide-light.svg" alt="Caminho de uma visita: visitante, Cloudflare, servidor Linux na Oracle Cloud com Caddy, containers Docker e PostgreSQL, e backup diário conferido. O GitHub Actions publica e o monitoramento avisa se algo cair." width="100%"></picture>
 
-#### Áreas de atuação
+### Open source
 
-- **Cloud e infraestrutura:** provisionamento e administração de servidores Linux na nuvem
-- **Containers:** empacotamento e execução de aplicações com Docker
-- **CI/CD:** pipelines de teste, build e deploy automatizados
-- **Redes e segurança:** VCN, sub-redes, firewall, DNS, TLS, proxy reverso e hardening de servidores
-- **Backup e continuidade:** backups automáticos, verificação de integridade e testes de restauração
-- **Observabilidade:** monitoramento de disponibilidade, logs e alertas
-- **Confiabilidade (SRE):** resposta a incidentes, pós-mortem e metas de disponibilidade (SLI e SLO)
-- **Platform Engineering:** padronização de servidores e pipelines reutilizáveis para publicar sistemas do mesmo jeito
-- **FinOps:** acompanhamento de custos e alertas de orçamento na nuvem
+- **[vps-tui](https://github.com/caiobarbosa-ads/vps-tui)**: painel no terminal para servidores Linux, com containers e logs ao vivo por SSH, sem instalar nada no servidor.
+- **[Silo](https://github.com/caiobarbosa-ads/silo-backups)**: painel de backups auto-hospedado que recebe, guarda e confere a integridade de cada cópia.
+- **[Hipocampo](https://github.com/caiobarbosa-ads/hipocampo)**: memória de longo prazo compartilhada entre agentes de IA, com busca e painel web.
+- **[git-setup](https://github.com/caiobarbosa-ads/git-setup)**: configuração de Git que barra senhas e chaves antes do commit.
 
-#### Em produção hoje
+### Apps
 
-- **Servidores na Oracle Cloud** (Ubuntu, ARM e x86), cada um com rede, firewall e IP próprios, gerenciados pelo console e pela OCI CLI
-- **Aplicações em containers** com Docker Compose, mais bancos PostgreSQL, Redis, filas e um servidor de vídeo em tempo real
-- **Proxy reverso com Caddy**, com HTTPS automático e roteamento por domínio
-- **DNS e proxy na Cloudflare** para os domínios dos clientes
-- **Backup diário automático** de todos os sistemas num servidor de backup próprio, com verificação de integridade por sha256 ([código aberto](https://github.com/caiobarbosa-ads/silo-backups))
-- **CI/CD com GitHub Actions**: testes, checagem de migrations antes do deploy e build de app iOS publicado na App Store
-- **Monitoramento** de disponibilidade, com alerta quando algum sistema sai do ar
-- **Manutenção contínua**: atualizações de sistema, padronização entre servidores, rotação de logs, proteção contra força bruta e orçamento com alertas de custo
+<a href="https://chapada.caiob.com.br"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/card-chapada-dark.webp"><source media="(max-width: 640px)" srcset="assets/card-chapada-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/card-chapada-largo-dark.webp"><img src="assets/card-chapada-largo-light.webp" alt="Chapada dos Veadeiros Criativa: guia da região com site, painel de gestão e app para iPhone" width="100%"></picture></a>
 
-#### Projetos open source
+[Abrir o site](https://chapada.caiob.com.br) · [Baixar na App Store](https://apps.apple.com/br/app/id6835622789)
 
-| Projeto | O que é |
-|---|---|
-| [vps-tui](https://github.com/caiobarbosa-ads/vps-tui) | Painel no terminal para servidores Linux: containers Docker e logs ao vivo por SSH, sem instalar nada nos servidores. |
-| [silo-backups](https://github.com/caiobarbosa-ads/silo-backups) | Painel de backups auto-hospedado: recebe os backups dos sistemas, guarda os últimos N de cada um e confere a integridade por sha256, com upload em partes que retoma de onde parou. |
-| [hipocampo](https://github.com/caiobarbosa-ads/hipocampo) | Memória de longo prazo compartilhada entre agentes de IA (Claude Code, Codex, Antigravity): servidor MCP, busca híbrida e painel web. |
-| [git-setup](https://github.com/caiobarbosa-ads/git-setup) | Configuração base de Git com hook de pre-commit que barra segredos, chaves e e-mail fora do noreply, e script que confere o histórico de um repositório. |
+### Matriz Office
 
-#### Competências
+<a href="https://nucleomatriz.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nucleo-dark.webp"><img src="assets/card-nucleo-light.webp" alt="Núcleo Matriz Office: plataforma de relacionamento com arquitetos e designers parceiros" width="410"></picture></a> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-propostas-dark.webp"><img src="assets/card-propostas-light.webp" alt="Matriz Propostas: propostas comerciais prontas em PDF" width="410"></picture>
+
+### Colégio Protágoras
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-atendimento-dark.webp"><img src="assets/card-atendimento-light.webp" alt="Protágoras Atendimento: WhatsApp, CRM, agenda e disparos em um só lugar" width="410"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aula-dark.webp"><img src="assets/card-aula-light.webp" alt="Protágoras Aula: aulas ao vivo, materiais e redações" width="410"></picture>
+
+### IQR
+
+<a href="https://www.iqr.com.br"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/card-iqr-dark.webp"><source media="(max-width: 640px)" srcset="assets/card-iqr-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/card-iqr-largo-dark.webp"><img src="assets/card-iqr-largo-light.webp" alt="IQR: site e sistema privado com drive corporativo, blog, currículos e canal de denúncias" width="100%"></picture></a>
+
+### Sites
+
+<a href="https://www.amcarsuspensao.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-amcar-dark.webp"><img src="assets/card-amcar-light.webp" alt="AM Car Suspensão: site da oficina, com contato rápido" width="410"></picture></a> <a href="https://www.maxconversoes.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-max-dark.webp"><img src="assets/card-max-light.webp" alt="Max Conversões: agência de Google Meu Negócio" width="410"></picture></a> <a href="https://christaro.caiob.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-christaro-dark.webp"><img src="assets/card-christaro-light.webp" alt="Chris Tarô: site da taróloga, com agendamento" width="410"></picture></a> <a href="https://deciocoutinho.caiob.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-decio-dark.webp"><img src="assets/card-decio-light.webp" alt="Decio Coutinho: especialista em economia e cidades criativas" width="410"></picture></a>
+
+### Competências
+
+<details>
+<summary>Ver todas as ferramentas e conceitos</summary>
 
 | Área | Ferramentas e conceitos |
 |---|---|
@@ -65,27 +62,8 @@ Também crio sistemas sob medida para clientes e ferramentas próprias para a op
 | Confiabilidade (SRE) | SLI e SLO · resposta a incidentes · pós-mortem |
 | FinOps | Orçamentos e alertas de custo · análise de faturamento na nuvem |
 
-#### Sistemas e apps em produção
+</details>
 
-| Projeto | O que é |
-|---|---|
-| [Núcleo Matriz Office](https://nucleomatriz.com.br) | Plataforma de relacionamento com arquitetos e designers parceiros: cadastro, pontos, vendas, benefícios e resgates, com painel administrativo e automações de e-mail. |
-| [Chapada dos Veadeiros Criativa](https://chapada.caiob.com.br) | Guia de cachoeiras, pousadas, restaurantes e eventos da região: site, painel de gestão, API e app para iPhone. [Baixe na App Store](https://apps.apple.com/br/app/id6835622789). |
-| [IQR](https://www.iqr.com.br) | Site institucional com sistema privado: drive corporativo, blog, currículos, canal de denúncias e gestão de usuários. |
+### Contato
 
-Também opero sistemas internos de clientes, que não são públicos: atendimento por WhatsApp com CRM, agenda e disparos; plataforma de aulas on-line com vídeo ao vivo; emissor de propostas comerciais com geração de PDF; e bases de conhecimento com IA para atendimento.
-
-#### Sites
-
-| Site | O que é |
-|---|---|
-| [AM Car Suspensão](https://www.amcarsuspensao.com.br) | Site da oficina, com página de contato rápido. |
-| [Max Conversões](https://www.maxconversoes.com.br) | Site institucional de uma agência de Google Meu Negócio. |
-
-#### Laboratório
-
-Mantenho um servidor próprio na Oracle Cloud dedicado a estudo, onde pratico Kubernetes, Terraform, pipelines de CI/CD e monitoramento antes de levar para produção.
-
-#### Contato
-
-[caiob.com.br](https://caiob.com.br) · [LinkedIn](https://www.linkedin.com/in/caiofonsecabarbosa)
+[caiob.com.br](https://caiob.com.br) · [LinkedIn](https://www.linkedin.com/in/caiofonsecabarbosa) · [Todos os links](https://links.caiob.com.br)
