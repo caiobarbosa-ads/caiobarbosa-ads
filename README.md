@@ -12,10 +12,10 @@ Aplico práticas de SRE e observabilidade para manter os serviços disponíveis,
 
 ### Open source
 
-- **[vps-tui](https://github.com/caiobarbosa-ads/vps-tui)**: monitora vários servidores Linux em uma tela só, com containers e logs ao vivo por SSH, sem instalar nada neles. Binários para Linux, macOS e Windows gerados no CI.
-- **[Silo](https://github.com/caiobarbosa-ads/silo-backups)**: centraliza os backups de vários sistemas, confere a integridade de cada cópia e avisa quando uma atrasa. Auto-hospedado.
-- **[Hipocampo](https://github.com/caiobarbosa-ads/hipocampo)**: memória de longo prazo compartilhada entre agentes de IA, com busca, painel web e teste de qualidade no CI. Auto-hospedado.
-- **[git-setup](https://github.com/caiobarbosa-ads/git-setup)**: configuração de Git que barra senhas e chaves antes do commit.
+- **[vps-tui](https://github.com/iosaka-co/vps-tui)**: monitora vários servidores Linux em uma tela só, com containers e logs ao vivo por SSH, sem instalar nada neles. Binários para Linux, macOS e Windows gerados no CI.
+- **[Silo](https://github.com/iosaka-co/silo-backups)**: centraliza os backups de vários sistemas, confere a integridade de cada cópia e avisa quando uma atrasa. Auto-hospedado.
+- **[Hipocampo](https://github.com/iosaka-co/hipocampo)**: memória de longo prazo compartilhada entre agentes de IA, com busca, painel web e teste de qualidade no CI. Auto-hospedado.
+- **[git-setup](https://github.com/iosaka-co/git-setup)**: configuração de Git que barra senhas e chaves antes do commit.
 
 ### Apps
 
