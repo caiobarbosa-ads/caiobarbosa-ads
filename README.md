@@ -1,6 +1,8 @@
-<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/banner-tall-dark.svg"><source media="(max-width: 640px)" srcset="assets/banner-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-wide-dark.svg"><img src="assets/banner-wide-light.svg" alt="Caio F. Barbosa, DevOps & Cloud Engineer. Infraestrutura, SRE e Platform Engineering." width="100%"></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/banner-tall-dark.svg"><source media="(max-width: 640px)" srcset="assets/banner-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-wide-dark.svg"><img src="assets/banner-wide-light.svg" alt="Caio F. Barbosa, Cloud DevOps Engineer & AI Builder. Cloud, infraestrutura como código, CI/CD, Kubernetes e SRE." width="100%"></picture>
 
-Cuido de todo o caminho de um sistema até a produção: servidor, rede, containers, publicação automática, domínio, backup e monitoramento. Hoje opero a infraestrutura de sistemas reais de clientes na **Oracle Cloud**. Minhas ferramentas: **AWS**, **Docker**, **Kubernetes** e **Terraform**.
+**Cloud DevOps Engineer** com atuação em todo o ciclo da infraestrutura: arquitetura em nuvem, automação, entrega contínua e operação em produção. Construo ambientes seguros, escaláveis e reproduzíveis com infraestrutura como código, containers e Kubernetes, e pipelines de CI/CD que tornam cada entrega rápida e previsível.
+
+Aplico práticas de SRE e observabilidade para manter os serviços disponíveis, responder a incidentes e controlar custos, junto dos times de desenvolvimento e de negócio.
 
 <picture><source media="(max-width: 640px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/icones-tall-dark-parado.webp"><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="assets/icones-tall-light-parado.webp"><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/icones-wide-dark-parado.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/icones-wide-light-parado.webp"><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/icones-tall-dark.webp"><source media="(max-width: 640px)" srcset="assets/icones-tall-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/icones-wide-dark.webp"><img src="assets/icones-wide-light.webp" alt="AWS, Docker, Terraform, Kubernetes, GitHub Actions, Oracle Cloud e Linux" width="100%"></picture>
 
@@ -10,9 +12,9 @@ Cuido de todo o caminho de um sistema até a produção: servidor, rede, contain
 
 ### Open source
 
-- **[vps-tui](https://github.com/caiobarbosa-ads/vps-tui)**: painel no terminal para servidores Linux, com containers e logs ao vivo por SSH, sem instalar nada no servidor.
-- **[Silo](https://github.com/caiobarbosa-ads/silo-backups)**: painel de backups auto-hospedado que recebe, guarda e confere a integridade de cada cópia.
-- **[Hipocampo](https://github.com/caiobarbosa-ads/hipocampo)**: memória de longo prazo compartilhada entre agentes de IA, com busca e painel web.
+- **[vps-tui](https://github.com/caiobarbosa-ads/vps-tui)**: monitora vários servidores Linux em uma tela só, com containers e logs ao vivo por SSH, sem instalar nada neles. Binários para Linux, macOS e Windows gerados no CI.
+- **[Silo](https://github.com/caiobarbosa-ads/silo-backups)**: centraliza os backups de vários sistemas, confere a integridade de cada cópia e avisa quando uma atrasa. Auto-hospedado.
+- **[Hipocampo](https://github.com/caiobarbosa-ads/hipocampo)**: memória de longo prazo compartilhada entre agentes de IA, com busca, painel web e teste de qualidade no CI. Auto-hospedado.
 - **[git-setup](https://github.com/caiobarbosa-ads/git-setup)**: configuração de Git que barra senhas e chaves antes do commit.
 
 ### Apps
@@ -44,23 +46,18 @@ Cuido de todo o caminho de um sistema até a produção: servidor, rede, contain
 
 | Área | Ferramentas e conceitos |
 |---|---|
-| Cloud | Oracle Cloud (Compute, VCN, Security Lists, Block Volume, IP reservado, Budgets, OCI CLI) · AWS (EC2, S3, IAM, VPC) · Google Cloud (GCP) |
-| Edge e hospedagem | Cloudflare (DNS, proxy, SSL) · Vercel |
-| Linux | Ubuntu · systemd · cron · journald · apt · permissões · processos · gerenciamento de disco |
-| Redes | TCP/IP · DNS · HTTP/HTTPS · TLS · portas · sub-redes · rotas · firewall · proxy reverso (Caddy) |
-| Scripts | Bash · Python |
-| Versionamento | Git · GitHub |
-| Containers | Docker · Docker Compose |
-| Orquestração | Kubernetes (k3s): pods, deployments, services, ingress · Helm |
-| Infraestrutura como código | Terraform |
-| Gerência de configuração | Ansible |
-| CI/CD | GitHub Actions |
-| Segurança | Autenticação por chave SSH · fail2ban · iptables · MFA · IAM com menor privilégio · segredos fora do repositório |
-| Dados | PostgreSQL · Redis · SQL · backup e restauração |
-| Backup e continuidade | Backup diário automatizado · verificação sha256 · testes de restauração |
-| Observabilidade | Monitoramento de disponibilidade · logs · alertas · Prometheus · Grafana |
-| Confiabilidade (SRE) | SLI e SLO · resposta a incidentes · pós-mortem |
-| FinOps | Orçamentos e alertas de custo · análise de faturamento na nuvem |
+| Cloud | AWS (EC2, S3, RDS, IAM, VPC, EKS, Lambda) · Google Cloud (GCP) · Oracle Cloud (OCI) · Cloudflare |
+| Infraestrutura como código | Terraform · Ansible · CloudFormation · ambientes reproduzíveis |
+| CI/CD e GitOps | GitHub Actions · GitLab CI · Jenkins · Argo CD · estratégias de deploy e rollback |
+| Containers e orquestração | Docker · Docker Compose · Kubernetes · Helm · escala automática |
+| Observabilidade | Prometheus · Grafana · CloudWatch · ELK · OpenTelemetry · logs, métricas e alertas |
+| Confiabilidade (SRE) | SLI e SLO · resposta a incidentes · pós-mortem · alta disponibilidade · recuperação de desastres |
+| Segurança (DevSecOps) | Gestão de segredos e variáveis de ambiente · IAM e menor privilégio · scan de vulnerabilidades · segurança no pipeline |
+| Redes | TCP/IP · DNS · HTTP/HTTPS · TLS · VPN · sub-redes e rotas · firewall · balanceamento de carga · proxy reverso |
+| Linux | Administração de servidores · systemd · permissões · processos · armazenamento · hardening |
+| Automação | Python · Bash · Git |
+| Dados | PostgreSQL · Redis · backup e restauração |
+| FinOps | Análise de custo · dimensionamento · orçamento e alertas |
 
 </details>
 
