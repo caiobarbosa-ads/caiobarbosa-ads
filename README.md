@@ -64,3 +64,5 @@ Aplico práticas de SRE e observabilidade para manter os serviços disponíveis,
 ### Contato
 
 [caiob.com.br](https://caiob.com.br) · [LinkedIn](https://www.linkedin.com/in/caiofonsecabarbosa) · [Todos os links](https://links.caiob.com.br)
+
+<a href="https://caiob.com.br"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/rodape-tall-dark.svg"><source media="(max-width: 640px)" srcset="assets/rodape-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/rodape-wide-dark.svg"><img src="assets/rodape-wide-light.svg" alt="Feito por iosaka" width="100%"></picture></a>
