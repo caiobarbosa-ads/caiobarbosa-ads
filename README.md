@@ -8,7 +8,9 @@ Aplico práticas de SRE e observabilidade para manter os serviços disponíveis,
 
 ### Como eu coloco um sistema no ar
 
-<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/infra-tall-dark.svg"><source media="(max-width: 640px)" srcset="assets/infra-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/infra-wide-dark.svg"><img src="assets/infra-wide-light.svg" alt="Caminho de uma visita: visitante, Cloudflare, servidor Linux na Oracle Cloud com proxy reverso, containers Docker e PostgreSQL, e backup diário conferido. O GitHub Actions publica e o monitoramento avisa se algo cair." width="100%"></picture>
+Este é o fluxo completo, para sistemas de grande porte. Em projetos menores, uso uma versão mais enxuta dele.
+
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/infra-tall-dark.svg"><source media="(max-width: 640px)" srcset="assets/infra-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/infra-wide-dark.svg"><img src="assets/infra-wide-light.svg" alt="Fluxo de entrega em quatro etapas. 1, integração contínua com GitHub Actions: pull request com revisão, testes, qualidade e segurança em paralelo, imagem Docker e registro. 2, entrega gradual: Argo CD, homologação e canary com 5%, 25% e 100% do tráfego. 3, produção com Terraform: usuários, Cloudflare, balanceador, Kubernetes em três zonas, PostgreSQL e Redis. 4, operação: OpenTelemetry, Prometheus, Grafana e alertas por SLO, que acionam o rollback automático." width="100%"></picture>
 
 ### Open source
 
