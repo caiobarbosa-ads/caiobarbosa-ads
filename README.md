@@ -8,7 +8,7 @@ Aplico práticas de SRE e observabilidade para manter os serviços disponíveis,
 
 ### Como eu coloco um sistema no ar
 
-<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/infra-tall-dark.svg"><source media="(max-width: 640px)" srcset="assets/infra-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/infra-wide-dark.svg"><img src="assets/infra-wide-light.svg" alt="Caminho de uma visita: visitante, Cloudflare, servidor Linux na Oracle Cloud com Caddy, containers Docker e PostgreSQL, e backup diário conferido. O GitHub Actions publica e o monitoramento avisa se algo cair." width="100%"></picture>
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/infra-tall-dark.svg"><source media="(max-width: 640px)" srcset="assets/infra-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/infra-wide-dark.svg"><img src="assets/infra-wide-light.svg" alt="Caminho de uma visita: visitante, Cloudflare, servidor Linux na Oracle Cloud com proxy reverso, containers Docker e PostgreSQL, e backup diário conferido. O GitHub Actions publica e o monitoramento avisa se algo cair." width="100%"></picture>
 
 ### Open source
 
